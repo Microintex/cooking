@@ -1,0 +1,212 @@
+[
+  {
+    "key": "assets_codex/background/back_1.png",
+    "path": "/assets/assets_codex/background/back_1.png",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "key": "assets_codex/background/back_2.png",
+    "path": "/assets/assets_codex/background/back_2.png",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "key": "assets_codex/background/background.png",
+    "path": "/assets/assets_codex/background/background.png",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "key": "assets_codex/background/chop_sticks.png",
+    "path": "/assets/assets_codex/background/chop_sticks.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/background/container.png",
+    "path": "/assets/assets_codex/background/container.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/background/lamp.png",
+    "path": "/assets/assets_codex/background/lamp.png",
+    "width": 1272,
+    "height": 1236
+  },
+  {
+    "key": "assets_codex/background/maneki_neko.png",
+    "path": "/assets/assets_codex/background/maneki_neko.png",
+    "width": 1312,
+    "height": 1199
+  },
+  {
+    "key": "assets_codex/background/sauces.png",
+    "path": "/assets/assets_codex/background/sauces.png",
+    "width": 1774,
+    "height": 887
+  },
+  {
+    "key": "assets_codex/background/table.png",
+    "path": "/assets/assets_codex/background/table.png",
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "key": "assets_codex/background/trash.png",
+    "path": "/assets/assets_codex/background/trash.png",
+    "width": 1312,
+    "height": 1199
+  },
+  {
+    "key": "assets_codex/dishes/nigiri_fish.png",
+    "path": "/assets/assets_codex/dishes/nigiri_fish.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/dishes/nigiri_tuna.png",
+    "path": "/assets/assets_codex/dishes/nigiri_tuna.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/dishes/roll_bad.png",
+    "path": "/assets/assets_codex/dishes/roll_bad.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/dishes/roll_cuc_fish_cream.png",
+    "path": "/assets/assets_codex/dishes/roll_cuc_fish_cream.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/dishes/roll_cucumber.png",
+    "path": "/assets/assets_codex/dishes/roll_cucumber.png",
+    "width": 1312,
+    "height": 1199
+  },
+  {
+    "key": "assets_codex/dishes/roll_fish.png",
+    "path": "/assets/assets_codex/dishes/roll_fish.png",
+    "width": 1303,
+    "height": 1207
+  },
+  {
+    "key": "assets_codex/dishes/roll_tuna.png",
+    "path": "/assets/assets_codex/dishes/roll_tuna.png",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "key": "assets_codex/ingredients/container/cream_cheese_container.png",
+    "path": "/assets/assets_codex/ingredients/container/cream_cheese_container.png",
+    "width": 1774,
+    "height": 887
+  },
+  {
+    "key": "assets_codex/ingredients/container/cucumber.png",
+    "path": "/assets/assets_codex/ingredients/container/cucumber.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/container/fish.png",
+    "path": "/assets/assets_codex/ingredients/container/fish.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/container/nori.png",
+    "path": "/assets/assets_codex/ingredients/container/nori.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/container/rice_container.png",
+    "path": "/assets/assets_codex/ingredients/container/rice_container.png",
+    "width": 1263,
+    "height": 1246
+  },
+  {
+    "key": "assets_codex/ingredients/container/tuna.png",
+    "path": "/assets/assets_codex/ingredients/container/tuna.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/cream.png",
+    "path": "/assets/assets_codex/ingredients/cream.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/rice.png",
+    "path": "/assets/assets_codex/ingredients/rice.png",
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "key": "assets_codex/ingredients/slice_cucumber.png",
+    "path": "/assets/assets_codex/ingredients/slice_cucumber.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/ingredients/slice_fish.png",
+    "path": "/assets/assets_codex/ingredients/slice_fish.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/ingredients/slice_nori.png",
+    "path": "/assets/assets_codex/ingredients/slice_nori.png",
+    "width": 1263,
+    "height": 1246
+  },
+  {
+    "key": "assets_codex/ingredients/slice_tuna.png",
+    "path": "/assets/assets_codex/ingredients/slice_tuna.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/instruments/knife.png",
+    "path": "/assets/assets_codex/instruments/knife.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/instruments/plate_blue.png",
+    "path": "/assets/assets_codex/instruments/plate_blue.png",
+    "width": 1774,
+    "height": 887
+  },
+  {
+    "key": "assets_codex/instruments/plate_extrablue.png",
+    "path": "/assets/assets_codex/instruments/plate_extrablue.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/instruments/plate_greem.png",
+    "path": "/assets/assets_codex/instruments/plate_greem.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/instruments/plate_red.png",
+    "path": "/assets/assets_codex/instruments/plate_red.png",
+    "width": 2172,
+    "height": 724
+  },
+  {
+    "key": "assets_codex/instruments/tatami.png",
+    "path": "/assets/assets_codex/instruments/tatami.png",
+    "width": 1536,
+    "height": 1024
+  }
+]
